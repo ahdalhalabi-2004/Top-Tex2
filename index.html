@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" href="top tex.jpg" >
+    <title >Top Tex Kasher</title>
+</head>
+<body>
+    <button id="Scroll">Click to Scroll</button>
+    <h1 id="h1">Top Tex Kasher</h1>
+
+    <div class="contener">
+        <div class="inputs">
+            <input class="ahd" type="text" name="Title" id="title" placeholder="Title">
+            <br>
+            <input  type="text" name="Type" id="Category" placeholder="Type Category">
+            <input type="text" name="Size" id="size" placeholder="Size">
+            <input type="text" name="Color"id="color" placeholder="Color">
+            <br>
+            <br>
+            <input onkeyup="gettotal()" type="number" name="Price" id="price" placeholder="Price">
+            <input onkeyup="gettotal()" type="number" name="Dilevary" id="dilevary" placeholder="Dilevary">
+            <br>
+             <h2 id="h3"> 
+                <small id="total" ></small>
+            </h2>
+             <br>
+            <input type="number" name="Count" id="count" placeholder="Count">
+            <br>
+            <button id="btncreate">Add Product</button>
+            <br>
+            <br>
+            <hr>
+            <hr>
+            <input onclick="searchahd(this.value)"  type="search" name="Search" id="search" placeholder="Search Product">
+            <button   id="btnsearch">Search</button>
+        </div>
+
+        <div class="table">
+            <table width="100%" border="1">
+                <thead>
+                    <tr id="tr">
+                        <td id="tr1">Id</td>
+                        <td id="tr2">Title</td>
+                        <td id="tr3">Category</td>
+                        <td id="tr4">Size</td>
+                        <td id="tr5">Color</td>
+                        <td id="tr6">Price</td>
+                        <td id="tr7">Dilevary</td>
+                        <td id="tr8">Total</td>                   
+                        <td id="tr9"></td>                   
+                        <td id="tr10"></td>                   
+                    </tr>
+                </thead>
+                <tbody id="tbody">
+                    <!-- <tr>
+                        <td>232</td>
+                        <td>32</td>
+                        <td>dsf</td>
+                        <td>sdf</td>
+                        <td>fsdf</td>
+                        <td>fsdf</td>
+                        <td>sdf</td>
+                        <td>dsf</td>
+                        <td><button id="de">Delete</button></td>
+                        <td><button id="up">Update</button></td>
+                    </tr> -->
+                </tbody>
+
+
+            </table>
+        </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script src="index.js"></script>
+</body>
+</html>
